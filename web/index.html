@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Habitat · Smart Home</title>
+    <meta name="theme-color" content="#15634d" />
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./app.css" />
+    <link rel="stylesheet" href="./theme.css" />
+  </head>
+  <body
+    data-id="10"
+    style="--brand: #15634d; --accent: #15634d; --soft: #ddf5e9"
+  >
+    <header>
+      <div>
+        <div class="brand">
+          <span class="mark"
+            ><svg class="icon" width="25" height="25">
+              <use href="./icons.svg#house-plug" /></svg></span
+          >Habitat<small>Smart Home</small>
+        </div>
+        <div class="row" id="nav">
+          <!--HUB--><button
+            id="appearance"
+            type="button"
+            class="quiet mini"
+            aria-label="Change theme"
+          ></button
+          ><button class="quiet" id="help" aria-label="How to use">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24">
+              <use href="./icons.svg#circle-help" /></svg
+            ><span class="helptext">Guide</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main></main>
+    <template id="guide"
+      ><p><b>Version 3.0</b></p>
+      <p>
+        Create simulator rules for temperature, daylight or occupancy. Test a
+        scene without connecting a physical device.
+      </p>
+      <p><b>More tools</b></p>
+      <p>
+        Set a one-time auto-off timer for a simulated device. Compare the
+        current settings with your saved scenes using adjustable watts, usage
+        hours and price per kWh. Both features stay in simulator mode.
+      </p>
+      <p>
+        Choose a room, switch a device on, and adjust the slider. Save the
+        current settings as a new scene. Select the scene to reapply it.
+      </p>
+      <p>
+        Set a timer for the next minute. Keep the page open and active, then
+        check Activity. Timers use local time and only affect simulated devices.
+      </p>
+      <p>
+        For physical lights and fans, use the downloadable project with a
+        configured Home Assistant server. It asks before sending real commands.
+      </p></template
+    >
+    <dialog></dialog>
+    <div role="status" id="notice" hidden></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

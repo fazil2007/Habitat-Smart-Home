@@ -1,0 +1,84 @@
+.scenes {
+  background: linear-gradient(110deg, #092f2c, #185c4a);
+  color: white;
+  border: 0;
+}
+.scenes h2 {
+  color: white;
+}
+.scene {
+  background: #ffffff1a;
+  border-radius: 12px;
+  gap: 0;
+}
+.scene button {
+  color: white;
+  background: transparent;
+}
+.scene button:hover {
+  background: #ffffff29;
+}
+.device {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  height: 52px;
+  width: 52px;
+  background: #edf0f6;
+  color: #627082;
+}
+.active {
+  border-color: #97c8a8;
+  background: linear-gradient(145deg, #e8f8ed, white);
+}
+.active .device {
+  background: var(--accent);
+  color: white;
+}
+.switch {
+  min-height: 32px;
+  width: 55px;
+  border-radius: 30px;
+  justify-content: start;
+  padding: 4px;
+  background: #98a3b1;
+}
+.switch span {
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: white;
+}
+.switch[aria-pressed='true'] {
+  background: var(--accent);
+  justify-content: end;
+}
+nav,
+.bottom {
+  margin: 23px 0;
+}
+.scroll {
+  max-height: 300px;
+}
+.bottom {
+  align-items: start;
+}
+.scene .quiet {
+  color: #cef3db;
+}
+article input {
+  margin: 6px 0;
+}
+
+.energy {
+  margin-top: 22px;
+}
+.energy .statbox {
+  background: var(--faint);
+}
+.energy details .row {
+  gap: 14px;
+}
+.energy details b {
+  max-width: 100%;
+}
